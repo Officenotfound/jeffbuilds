@@ -738,3 +738,5 @@ html:has(dialog[open]) { overflow: hidden; }
 }
 @media (max-width: 900px) { .menu-clock { display: none; } }
 @media (prefers-reduced-motion: reduce) { .logo:hover { animation: none; } }
+
+.section-label-apps { margin-top: 64px; }

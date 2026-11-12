@@ -77,7 +77,7 @@
           <div class="t-line"><span class="t-prompt">$ </span><span class="t-cmd">whoami</span></div>
           <div class="t-line t-output highlight">jeff. builder by nature, curious by default.</div>
           <div class="t-line"><span class="t-prompt">$ </span><span class="t-cmd">ls ./shipped</span></div>
-          <div class="t-line t-output">The Deli Club/ Nicago/ Tierra Alta/ Letterhome/ Clickguard/ QuietMic/ Carlando/ Narrative Domain/ 404: Office Not Found/</div>
+          <div class="t-line t-output">The Deli Club/ 404: Office Not Found/ Nicago/ Letterhome/ Narrative Domain/ Tierra Alta/ Carlando/ Clickguard/ QuietMic/</div>
           <div class="t-line"><span class="t-prompt">$ </span><span class="t-cmd">cat why.txt</span></div>
           <div class="t-line t-output highlight">the day job pays the bills. this is what i actually love.</div>
         </div>
@@ -91,8 +91,8 @@
   </section>
 
   <section class="projects">
-    <p class="section-label">// projects</p>
-    <div class="projects-list" id="cards">
+    <p class="section-label">// websites</p>
+    <div class="projects-list" id="cards" data-group="websites">
 
       <a href="https://thedeliclub.org" target="_blank" rel="noopener" class="project">
         <div class="project-head">
@@ -103,6 +103,24 @@
         <p class="project-stack">Cloudflare Workers · Durable Objects · JavaScript · CSS</p>
       </a>
 
+      <a href="https://404officenotfound.com" target="_blank" rel="noopener" class="project">
+        <div class="project-head">
+          <h3 class="project-name">404: Office Not Found</h3>
+          <span class="project-meta">2024 <span class="project-arrow" aria-hidden="true">↗</span></span>
+        </div>
+        <p class="project-desc">A fast, self-hosted publishing platform for remote workers and expats, built from scratch. No WordPress, no front-end framework.</p>
+        <p class="project-stack">Node.js · Express · SQLite · Caddy</p>
+      </a>
+
+      <a href="https://www.nicago.com" target="_blank" rel="noopener" class="project">
+        <div class="project-head">
+          <h3 class="project-name">Nicago</h3>
+          <span class="project-meta">2026 <span class="project-arrow" aria-hidden="true">↗</span></span>
+        </div>
+        <p class="project-desc">Helping people escape high costs and relocate to Nicaragua. Guides, real estate referrals, and expat consulting.</p>
+        <p class="project-stack">Next.js · TypeScript · Tailwind · Supabase</p>
+      </a>
+
       <a href="https://letterhome.ca" target="_blank" rel="noopener" class="project">
         <div class="project-head">
           <h3 class="project-name">Letterhome</h3>
@@ -110,24 +128,6 @@
         </div>
         <p class="project-desc">Print and mail real letters to Canada from anywhere. No Canadian address required.</p>
         <p class="project-stack">Node.js · Express · SQLite · Stripe</p>
-      </a>
-
-      <a href="https://github.com/officenotfound/Clickguard" target="_blank" rel="noopener" class="project">
-        <div class="project-head">
-          <h3 class="project-name">ClickGuard</h3>
-          <span class="project-meta">2025 <span class="project-arrow" aria-hidden="true">↗</span></span>
-        </div>
-        <p class="project-desc">Kills the double click bug in Logitech mice. A software fix, not a new mouse.</p>
-        <p class="project-stack">Swift · SwiftUI · Cocoa · macOS</p>
-      </a>
-
-      <a href="https://github.com/officenotfound/noise-cancel" target="_blank" rel="noopener" class="project">
-        <div class="project-head">
-          <h3 class="project-name">QuietMic</h3>
-          <span class="project-meta">2026 <span class="project-arrow" aria-hidden="true">↗</span></span>
-        </div>
-        <p class="project-desc">Free, open-source AI noise canceller. Strips background noise from your mic for every app at once — no account, no GPU required.</p>
-        <p class="project-stack">Rust · Windows · macOS</p>
       </a>
 
       <a href="https://narrative-domain.pages.dev/" target="_blank" rel="noopener" class="project">
@@ -148,15 +148,6 @@
         <p class="project-stack">Next.js · Cloudflare · TypeScript</p>
       </a>
 
-      <a href="https://www.nicago.com" target="_blank" rel="noopener" class="project">
-        <div class="project-head">
-          <h3 class="project-name">Nicago</h3>
-          <span class="project-meta">2026 <span class="project-arrow" aria-hidden="true">↗</span></span>
-        </div>
-        <p class="project-desc">Helping people escape high costs and relocate to Nicaragua. Guides, real estate referrals, and expat consulting.</p>
-        <p class="project-stack">Next.js · TypeScript · Tailwind · Supabase</p>
-      </a>
-
       <a href="https://carlandomobilebrakes.com" target="_blank" rel="noopener" class="project">
         <div class="project-head">
           <h3 class="project-name">Carlando Mobile Brakes</h3>
@@ -166,13 +157,27 @@
         <p class="project-stack">Cloudflare Workers · D1 · JavaScript · CSS</p>
       </a>
 
-      <a href="https://404officenotfound.com" target="_blank" rel="noopener" class="project">
+    </div>
+
+    <p class="section-label section-label-apps">// apps</p>
+    <div class="projects-list" id="apps" data-group="apps">
+
+      <a href="https://github.com/officenotfound/Clickguard" target="_blank" rel="noopener" class="project">
         <div class="project-head">
-          <h3 class="project-name">404: Office Not Found</h3>
-          <span class="project-meta">2024 <span class="project-arrow" aria-hidden="true">↗</span></span>
+          <h3 class="project-name">ClickGuard</h3>
+          <span class="project-meta">2025 <span class="project-arrow" aria-hidden="true">↗</span></span>
         </div>
-        <p class="project-desc">A fast, self-hosted publishing platform for remote workers and expats, built from scratch. No WordPress, no front-end framework.</p>
-        <p class="project-stack">Node.js · Express · SQLite · Caddy</p>
+        <p class="project-desc">Kills the double click bug in Logitech mice. A software fix, not a new mouse.</p>
+        <p class="project-stack">Swift · SwiftUI · Cocoa · macOS</p>
+      </a>
+
+      <a href="https://github.com/officenotfound/noise-cancel" target="_blank" rel="noopener" class="project">
+        <div class="project-head">
+          <h3 class="project-name">QuietMic</h3>
+          <span class="project-meta">2026 <span class="project-arrow" aria-hidden="true">↗</span></span>
+        </div>
+        <p class="project-desc">Free, open-source AI noise canceller. Strips background noise from your mic for every app at once — no account, no GPU required.</p>
+        <p class="project-stack">Rust · Windows · macOS</p>
       </a>
 
     </div>

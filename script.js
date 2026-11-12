@@ -4,7 +4,7 @@ const lines = [
   { type: 'cmd',    text: 'whoami' },
   { type: 'output', text: 'jeff. builder by nature, curious by default.', highlight: true },
   { type: 'cmd',    text: 'ls ./shipped' },
-  { type: 'output', text: "The Deli Club/   Nicago/   Tierra Alta/   Letterhome/   Clickguard/   QuietMic/   Carlando/   Narrative Domain/   404: Office Not Found/" },
+  { type: 'output', text: "The Deli Club/   404: Office Not Found/   Nicago/   Letterhome/   Narrative Domain/   Tierra Alta/   Carlando/   Clickguard/   QuietMic/" },
   { type: 'cmd',    text: 'cat why.txt' },
   { type: 'output', text: 'the day job pays the bills. this is what i actually love.', highlight: true },
 ];
@@ -302,7 +302,7 @@ function runCommand(raw) {
     print('  ↑ ↓ recall  ·  tab completes', 'dim');
   }
   else if (c === 'ls') {
-    print('The Deli Club/   Nicago/   Tierra Alta/   Letterhome/   ClickGuard/   QuietMic/   Carlando/   Narrative Domain/   404/');
+    print('The Deli Club/   404/   Nicago/   Letterhome/   Narrative Domain/   Tierra Alta/   Carlando/   ClickGuard/   QuietMic/');
   }
   else if (c === 'whoami') {
     print('jeff. builder by nature, curious by default.', 'highlight');
@@ -1103,7 +1103,7 @@ function playSnake() {
   if (keyHint) keyHint.textContent = isMac ? '⌘K' : 'Ctrl K';
 
   const items = [...document.querySelectorAll('.project')].map(a => ({
-    group: 'projects',
+    group: a.closest('[data-group]').dataset.group,
     label: a.querySelector('.project-name').textContent,
     hint: new URL(a.href).hostname.replace(/^www\./, ''),
     url: a.href
