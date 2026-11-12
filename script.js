@@ -136,8 +136,8 @@ const projects = {
   },
   '404': {
     name: '404: Office Not Found', url: 'https://404officenotfound.com',
-    desc: 'The remote work resource I wish I had when I started. Learn from my failures.',
-    stack: 'WordPress · HTML · CSS',
+    desc: 'A fast, self-hosted publishing platform for remote workers and expats, built from scratch. No WordPress, no front-end framework.',
+    stack: 'Node.js · Express · SQLite · Caddy',
     aliases: ['office', 'officenotfound']
   }
 };
@@ -319,7 +319,7 @@ function runCommand(raw) {
   }
   else if (c === 'stats') {
     print('projects shipped:  ' + Object.keys(projects).length + ' (and counting)');
-    print('stack in rotation: Node.js, Rust, Swift, Next.js, Cloudflare Workers, WordPress, vanilla JS', 'dim');
+    print('stack in rotation: Node.js, Rust, Swift, Next.js, Cloudflare Workers, SQLite, vanilla JS', 'dim');
     print('building since:    2024', 'dim');
   }
   else if (c === 'uses') {
