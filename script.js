@@ -102,7 +102,7 @@ const projects = {
   },
   letterhome: {
     name: 'Letterhome', url: 'https://letterhome.ca',
-    desc: 'Print and mail real letters to Canada from anywhere. No Canadian address required.',
+    desc: 'Print and mail real letters worldwide, ordered from anywhere. Built for the US, Canada, UK, Europe and India.',
     stack: 'Node.js · Express · SQLite · Stripe'
   },
   clickguard: {
