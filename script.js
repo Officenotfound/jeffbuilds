@@ -101,7 +101,7 @@ const projects = {
     aliases: ['nica', 'nicaragua']
   },
   letterhome: {
-    name: 'Letterhome', url: 'https://letterhome.ca',
+    name: 'Letterhome', url: 'https://letterhome.org',
     desc: 'Print and mail real letters worldwide, ordered from anywhere. Built for the US, Canada, UK, Europe and India.',
     stack: 'Node.js · Express · SQLite · Stripe'
   },
