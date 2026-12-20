@@ -5,4 +5,48 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>
+    <loc>https://jeffbuilds.ca/blog/</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jeffbuilds.ca/blog/the-deli-club/</loc>
+    <lastmod>2026-11-02</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jeffbuilds.ca/blog/404-office-not-found/</loc>
+    <lastmod>2024-06-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jeffbuilds.ca/blog/nicago/</loc>
+    <lastmod>2026-10-05</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jeffbuilds.ca/blog/letterhome-since-september/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jeffbuilds.ca/blog/letterhome/</loc>
+    <lastmod>2026-09-14</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jeffbuilds.ca/blog/narrative-domain/</loc>
+    <lastmod>2026-08-20</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jeffbuilds.ca/blog/tierra-alta-ecolodge/</loc>
+    <lastmod>2026-09-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jeffbuilds.ca/blog/carlando-mobile-brakes/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <priority>0.6</priority>
+  </url>
 </urlset>

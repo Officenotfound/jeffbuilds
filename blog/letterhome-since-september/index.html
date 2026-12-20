@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Letterhome since September: what changed | Jeff Builds</title>
+  <meta name="description" content="Two months after launch, Letterhome has local pricing, French and Spanish order forms, a stricter admin side and an order form that older customers can follow.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://jeffbuilds.ca/blog/letterhome-since-september/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body class="blog">
+  <main class="post-wrap">
+    <a class="post-back" href="../">&larr; blog index</a>
+    <article class="post">
+      <p class="post-date"><time datetime="2026-11-18">November 18, 2026</time></p>
+      <h1>Letterhome since September: what changed</h1>
+      <p class="post-lead">The first post described a simple idea. Two months of real orders have rearranged most of the details.</p>
+      <p>The biggest change is who uses it. I expected people in Canada writing to relatives. Orders also come from the United States, the United Kingdom and Australia, so each of those now has its own pages, prices in local currency, and a French and Spanish version of the order form.</p>
+      <p>On my side I built an approvals screen, because I still look at every paid order before it goes to print. Each one shows the address checks and a preview of the letter, and a simple scanner holds anything that looks wrong. Nothing is sent until I press the button. The fulfilment clock now counts business hours only, since a letter paid for on Saturday night cannot be mailed before Monday.</p>
+      <p>I moved the site to a new server in November and set up regular backups, plus a check that opens the newest backup to prove it can be restored. Before the last release I clicked through a full order by hand, with a fake card, on top of the automated tests.</p>
+      <p>The most useful lesson came from one email. A customer had made an account, saved a return address and a recipient, and believed that was an order. Nothing was wrong with the code. The page just never told them to press the button. The account page now says so, the steps are numbered 1, 2, 3 instead of roman numerals, and the text is larger. It is a small change that I would not have thought of without the email.</p>
+      <p>I also keep writing guides on things people actually search for, from stamp prices to how to address a letter in India. I link a source for any fact that could be out of date, and I say so on the page when I could not confirm something.</p>
+      <p class="post-link">Visit <a href="https://letterhome.ca">Letterhome</a>, or read the <a href="../letterhome/">first post</a>.</p>
+    </article>
+    <p class="post-foot"><a href="../../">jeffbuilds.ca</a> &middot; <a href="mailto:404officenotfound@gmail.com">email</a></p>
+  </main>
+</body>
+</html>

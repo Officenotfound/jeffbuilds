@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moving 404: Office Not Found off WordPress | Jeff Builds</title>
+  <meta name="description" content="I ran 404: Office Not Found on WordPress for a while. Then I rebuilt it from scratch, and it now runs on about 3,100 lines of code.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://jeffbuilds.ca/blog/404-office-not-found/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body class="blog">
+  <main class="post-wrap">
+    <a class="post-back" href="../">&larr; blog index</a>
+    <article class="post">
+      <p class="post-date"><time datetime="2024-06-10">June 10, 2024</time></p>
+      <h1>Moving 404: Office Not Found off WordPress</h1>
+      <p class="post-lead">I ran 404: Office Not Found on WordPress for a while. Then I rebuilt it from scratch, and it now runs on about 3,100 lines of code.</p>
+      <p>The site publishes guides for people who work remotely and live abroad: country guides, city guides, visa notes and a series on setting up a remote workstation. The old WordPress install was slow and needed constant updates, so I replaced it.</p>
+      <p>The new version is Node.js with Express and SQLite. Posts are Markdown files that get synced into the database when I deploy. It has three dependencies in total. The admin panel is my own, and it includes a link checker and a checker for my writing rules, so a bad post fails before it goes live.</p>
+      <p>It runs on a small VPS behind Caddy and Cloudflare. Pages load fast because there is very little to load. The site also has a remote jobs feed that pulls listings from Greenhouse, Ashby, Lever and Workable, plus short links for the newsletter.</p>
+      <p class="post-link">Visit <a href="https://404officenotfound.com">404: Office Not Found</a>.</p>
+    </article>
+    <p class="post-foot"><a href="../../">jeffbuilds.ca</a> &middot; <a href="mailto:404officenotfound@gmail.com">email</a></p>
+  </main>
+</body>
+</html>

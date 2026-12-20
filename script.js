@@ -78,7 +78,7 @@ const observer = new IntersectionObserver(entries => {
 document.querySelectorAll('.project').forEach(el => observer.observe(el));
 
 /* ── hello, devtools ── */
-console.log('%chey, you opened devtools 👀', 'color:#4d9fff;font-weight:700;font-size:13px');
+console.log('%chey, you opened devtools', 'color:#4d9fff;font-weight:700;font-size:13px');
 console.log('%cthis whole thing is hand-coded. no framework, no build step, 0 dependencies.', 'color:#888');
 console.log('%csource → https://github.com/officenotfound/jeffbuilds', 'color:#888');
 console.log('%cps: type `help` in the terminal up top. there are games in here.', 'color:#888');
@@ -112,7 +112,7 @@ const projects = {
   },
   quietmic: {
     name: 'QuietMic', url: 'https://github.com/officenotfound/noise-cancel',
-    desc: 'Free, open-source AI noise canceller. Strips background noise from your mic for every app at once — no account, no GPU required.',
+    desc: 'Free, open-source AI noise canceller. Strips background noise from your mic for every app at once. No account and no GPU needed.',
     stack: 'Rust · Windows · macOS',
     aliases: ['quietmic', 'noisecanceller', 'noise']
   },
@@ -130,7 +130,7 @@ const projects = {
   },
   narrativedomain: {
     name: 'Narrative Domain', url: 'https://narrative-domain.pages.dev/',
-    desc: 'A quietly elegant site for a boutique PR agency.',
+    desc: 'Site for a small PR and communications firm.',
     stack: 'Next.js · React · TypeScript · Tailwind',
     aliases: ['narrative', 'narrativedomain', 'pr']
   },
@@ -302,7 +302,7 @@ function runCommand(raw) {
     print('  ↑ ↓ recall  ·  tab completes', 'dim');
   }
   else if (c === 'ls') {
-    print('The Deli Club/   404/   Nicago/   Letterhome/   Narrative Domain/   Tierra Alta/   Carlando/   ClickGuard/   QuietMic/');
+    print('The Deli Club/   404/   Nicago/   Letterhome/   Narrative Domain/   Tierra Alta/   Carlando/   Navaja/   ClickGuard/   QuietMic/');
   }
   else if (c === 'whoami') {
     print('jeff. builder by nature, curious by default.', 'highlight');
@@ -367,8 +367,9 @@ function runCommand(raw) {
   else if (c === 'tetris') { print('booting tetris...  arrows + space, or swipe + tap  ·  [ esc ] quit', 'dim'); playTetris(); }
   else if (c === 'sudo') { print('nice try. you are not in the sudoers file. this incident will be reported.', 't-error'); }
   else if (c === 'rm' && /(-rf|--no-preserve-root)/.test(arg)) { print('absolutely not.', 't-error'); }
-  else if (c === 'coffee') { print('brewing... ☕ always.', 'highlight'); }
-  else if (c === 'hire' || cmd.toLowerCase() === 'hire me') { printRaw('let’s talk → <a href="mailto:404officenotfound@gmail.com" style="color:var(--accent)">404officenotfound@gmail.com</a>'); }
+  else if (c === 'blog') { printRaw('<a href="blog/" style="color:var(--accent)">opening blog/</a>'); setTimeout(() => { location.href = 'blog/'; }, 400); }
+  else if (c === 'coffee') { print('brewing... always.', 'highlight'); }
+  else if (c === 'hire' || cmd.toLowerCase() === 'hire me') { printRaw('get in touch → <a href="mailto:404officenotfound@gmail.com" style="color:var(--accent)">404officenotfound@gmail.com</a>'); }
   else if (c === 'exit' || c === 'q') { print('there is no escape. (but you can scroll.)', 'dim'); }
   else if (c === 'echo') { print(arg); }
   else if (SWEAR_RE.test(cmd)) { print(pick(SWEAR_REPLIES), 'highlight'); }

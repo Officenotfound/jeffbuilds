@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Building an order form that sends itself by WhatsApp | Jeff Builds</title>
+  <meta name="description" content="The Deli Club is a sandwich club with a weekly menu. The owner wanted orders without an app, so I made one page that does the whole job.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://jeffbuilds.ca/blog/the-deli-club/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body class="blog">
+  <main class="post-wrap">
+    <a class="post-back" href="../">&larr; blog index</a>
+    <article class="post">
+      <p class="post-date"><time datetime="2026-11-02">November 2, 2026</time></p>
+      <h1>Building an order form that sends itself by WhatsApp</h1>
+      <p class="post-lead">The Deli Club is a sandwich club with a weekly menu. The owner wanted orders without an app, so I made one page that does the whole job.</p>
+      <p>Orders arrive on WhatsApp, because that is where the customers already are. The page collects the sandwich for each day, a delivery zone, an address with landmarks, a name, a phone number and a payment method. There is a notes field for things like allergies. Then the customer signs the order and presses one button, and WhatsApp opens with the message written out.</p>
+      <p>The signature field was the owner's idea. It makes people slow down for a second and read what they are ordering. There is also a hidden field that real people never see, which catches most form bots.</p>
+      <p>The site is written in Spanish, in the way people actually talk to each other, and it runs on Cloudflare Workers with Durable Objects, so it needs no server to maintain. A fixed button follows you down the page and jumps back to the order form.</p>
+      <p class="post-link">Visit <a href="https://thedeliclub.org">The Deli Club</a>.</p>
+    </article>
+    <p class="post-foot"><a href="../../">jeffbuilds.ca</a> &middot; <a href="mailto:404officenotfound@gmail.com">email</a></p>
+  </main>
+</body>
+</html>

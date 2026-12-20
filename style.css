@@ -740,3 +740,20 @@ html:has(dialog[open]) { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) { .logo:hover { animation: none; } }
 
 .section-label-apps { margin-top: 64px; }
+
+/* blog (reached only by typing `blog` in the terminal) */
+.blog nav, .blog .crt-overlay { display: none; }
+.post-wrap { max-width: 680px; margin: 0 auto; padding: 48px 16px 80px; font-family: var(--font-sans); color: var(--text); }
+.post-wrap h1 { font-family: var(--font-mono); font-size: 1.75rem; line-height: 1.25; font-weight: 700; margin: 8px 0 16px; }
+.post-wrap p { font-size: 1.0625rem; line-height: 1.7; color: var(--text-2); margin-bottom: 18px; }
+.post-wrap a { color: var(--accent); text-underline-offset: 3px; }
+.post-wrap a:hover { text-decoration: underline; }
+.post-back { display: inline-block; font-family: var(--font-mono); font-size: 0.85rem; margin-bottom: 32px; text-decoration: none; }
+.post-date { font-family: var(--font-mono); font-size: 0.8rem !important; color: var(--muted) !important; margin-bottom: 0 !important; }
+.post-wrap .post-lead { color: var(--text); font-size: 1.15rem; }
+.post-link { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--border); }
+.post-foot { margin-top: 56px; font-family: var(--font-mono); font-size: 0.8rem !important; color: var(--muted) !important; }
+.post-list { list-style: none; margin-top: 32px; }
+.post-list li { display: grid; gap: 2px; padding: 16px 0; border-top: 1px solid var(--border); }
+.post-list time, .post-list span { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); }
+.post-list a { font-size: 1.05rem; font-weight: 500; text-decoration: none; }
